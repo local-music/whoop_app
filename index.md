@@ -76,7 +76,7 @@ The latest version will always be available at this page.
 
 For privacy questions, data requests or general enquiries, contact:
 
-**Email:** [YOUR SUPPORT EMAIL]
+**Email:** lukethomas.budzynska@gmail.com
 
 ---
 
